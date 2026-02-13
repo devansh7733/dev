@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aakshobhay ❤️ Yashna</title>
+</head>
+
+<body style="margin:0; font-family:Arial; background:#fff5f8;">
+
+<center style="padding:20px;">
+<h1 style="color:#e91e63;">Happy Valentine’s Day 💖</h1>
+<h2 style="color:#d63384;">Aakshobhay & Yashna</h2>
+<p style="font-size:14px;">A tiny space made only for two hearts ✨</p>
+</center>
+
+<!-- Secret Message -->
+<details style="background:white; margin:15px; padding:15px; border-radius:15px; box-shadow:0 0 10px #ffd1dc;">
+<summary><b>Open a little secret 💌</b></summary>
+<p style="margin-top:10px;">
+Some people don’t just enter your life,<br>
+they quietly become your favorite place.<br><br>
+And maybe… this is one of those stories 💗
+</p>
+</details>
+
+<!-- Love Meter -->
+<div style="background:white; margin:15px; padding:15px; border-radius:15px;">
+<p><b>How strong is this bond?</b></p>
+<input type="range" min="0" max="100" value="50" style="width:100%;"
+oninput="showLove(this.value)">
+<p id="loveResult" style="text-align:center; font-weight:bold; margin-top:8px;">
+Slide to see ✨
+</p>
+</div>
+
+<script>
+function showLove(val){
+ if(val < 20) document.getElementById("loveResult").innerHTML = "Just the beginning 🌸";
+ else if(val < 40) document.getElementById("loveResult").innerHTML = "Getting closer 💫";
+ else if(val < 60) document.getElementById("loveResult").innerHTML = "Something special 💕";
+ else if(val < 80) document.getElementById("loveResult").innerHTML = "Very strong bond ❤️";
+ else document.getElementById("loveResult").innerHTML = "Infinite & unstoppable 💖";
+}
+</script>
+
+<!-- Cute Choices -->
+<div style="background:white; margin:15px; padding:15px; border-radius:15px;">
+<p><b>Pick a vibe for today:</b></p>
+
+<button onclick="vibe(1)" style="margin:5px;">Calm & Sweet 🌷</button>
+<button onclick="vibe(2)" style="margin:5px;">Fun & Playful ✨</button>
+<button onclick="vibe(3)" style="margin:5px;">Romantic Mood 💞</button>
+
+<p id="vibeBox" style="margin-top:10px; color:#e91e63;"></p>
+</div>
+
+<script>
+function vibe(type){
+ if(type==1)
+  document.getElementById("vibeBox").innerHTML =
+  "Some days are soft… like comfort in each other’s presence 🌸";
+
+ if(type==2)
+  document.getElementById("vibeBox").innerHTML =
+  "Laugh a little more today. Memories love happy moments ✨";
+
+ if(type==3)
+  document.getElementById("vibeBox").innerHTML =
+  "Two hearts. One quiet understanding. That’s enough 💕";
+}
+</script>
+
+<!-- Random Wish -->
+<div style="background:white; margin:15px; padding:15px; border-radius:15px;">
+<p><b>Click for a random wish 💫</b></p>
+<button onclick="wish()">Generate Wish</button>
+<p id="wishBox" style="margin-top:8px; color:#d63384;"></p>
+</div>
+
+<script>
+function wish(){
+ var w = [
+ "May your smiles never fade 💖",
+ "May small moments turn into beautiful memories ✨",
+ "May your bond grow stronger every day 🌹",
+ "May happiness find you both effortlessly 💕"
+ ];
+ document.getElementById("wishBox").innerHTML =
+ w[Math.floor(Math.random()*w.length)];
+}
+</script>
+
+<!-- Final Note -->
+<div style="background:white; margin:15px; padding:15px; border-radius:15px;">
+<p><b>A Simple Note</b></p>
+<p>
+Not every connection needs loud words.<br>
+Sometimes it’s just comfort, laughter,<br>
+and knowing someone is there.<br><br>
+Happy Valentine’s Day ❤️
+</p>
+</div>
+
+<footer>
+<center>
+<p style="font-size:12px; margin:20px; color:#888;">
+Made with love 💗
+</p>
+</center>
+</footer>
+
+</body>
+</html>
